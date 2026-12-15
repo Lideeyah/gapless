@@ -69254,3 +69254,6 @@ timestamp_utc,ticker,jupiter_price_usd,market_open,equity_feed,equity_price,equi
 2026-12-15T00:20:00Z,NVDAx,123.99180850442006,0,Equity.US.NVDA/USD,,,,not_entitled,Crypto.NVDAX/USD,,,,not_entitled
 2026-12-15T00:20:00Z,TSLAx,363.08916932598964,0,Equity.US.TSLA/USD,,,,not_entitled,Crypto.TSLAX/USD,,,,not_entitled
 2026-12-15T00:20:00Z,SPYx,700.2990499389338,0,Equity.US.SPY/USD,,,,not_entitled,Crypto.SPYX/USD,,,,not_entitled
+2026-12-15T00:25:00Z,NVDAx,124.14325447459632,0,Equity.US.NVDA/USD,,,,not_entitled,Crypto.NVDAX/USD,,,,not_entitled
+2026-12-15T00:25:00Z,TSLAx,363.2356607472849,0,Equity.US.TSLA/USD,,,,not_entitled,Crypto.TSLAX/USD,,,,not_entitled
+2026-12-15T00:25:00Z,SPYx,700.4669774616232,0,Equity.US.SPY/USD,,,,not_entitled,Crypto.SPYX/USD,,,,not_entitled
